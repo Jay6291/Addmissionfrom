@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+</head>
+<style>
+    .container{
+        border: 1px solid black;
+        height: 100vh;
+        display: flex;
+    }
+    .top{
+        border: 1px solid black;
+        height: 100vh;
+        width: 30%;
+        background-color: black;
+        
+    
+    }.vssd{
+        border: 1px solid black;
+        height: 12vh;
+        text-align: right;
+        font-size: 25px;
+        color: white;
+    
+    }
+    .dashbord{
+        border: 1px solid black;
+        height: 8vh;
+        text-align: center;
+        font-size: 18px;
+         color: white;
+         gap :20px;
+    }
+    .Admission{
+        border: 1px solid black;
+        height: 8vh;
+        text-align: center;
+        font-size: 18px;
+         color: white;
+    }
+    .student{
+        border: 1px solid black;
+        height: 8vh;
+        text-align: center;
+        font-size: 18px;
+         color: white;
+    }
+    .addfee{
+        border: 1px solid black;
+        height: 8vh;
+        text-align: center;
+        font-size: 18px;
+         color: white;
+    }.reports{
+        border: 1px solid black;
+         height: 8vh;
+         text-align: center;
+        font-size: 18px;
+         color: white;
+    }
+    .sfcourses{
+        border: 1px solid black;
+        height: 8vh;
+         text-align: center;
+        font-size: 18px;
+         color: white;
+    }
+    .masters{
+        border: 1px solid black;
+        height: 8vh;
+         text-align: center;
+        font-size: 18px;
+         color: white;
+  }
+    .setting{
+        border: 1px solid black;
+        height: 8vh;
+         text-align: center;
+        font-size: 18px;
+         color: white;
+    }
+    .logout{
+        border: 1px solid black;
+        height: 8vh;
+         text-align: center;
+        font-size: 18px;
+         color: white;
+    }.welcome{
+        border: 1px solid black;
+        height: 12vh;
+        text-align: right;
+        font-size: 25px;
+         color: white;
+    }
+     .box{
+        border: 1px;
+        height: 100vh;
+        width: 70%;
+    }.nav{
+        border: 1px solid black;
+        height: 8vh;
+        padding: 10px;
+        display: flex;
+        gap:10px
+      
+    }.edit{
+        border: 1px;
+        height: 50%;
+        width: 50%;
+        font-size: 20px;
+    }.search{
+         border: 1px;
+        height: 50%;
+        width: 30%;
+        font-size: 20px;
+        align-items: end;
+        text-align: center;
+        background-color: blue;
+        color: white;
+        border-radius: 10px;
+    }
+    .application{
+          border: 1px solid;
+        height: 50%;
+        width: 30%;
+        font-size: 18px;
+        text-align: center;
+    }.form{
+        border: 1px;
+        height: 5vh;
+        text-align: center;
+        font-size: 20px;
+        background-color: blue;
+        color: white;
+    }.Number{
+        width: 40%;
+        padding: 10px;
+    }.update{
+        border: 1px;
+        height: 5vh;
+        width: 25%;
+        margin-left: 30vw;
+        text-align: center;
+        font-size: 20px;
+        background-color: green;
+        color: white;
+    }
+</style>
+<body>
+    <div class="container"> <div class="top">
+        <div class="vssd"><i class="bi bi-bluesky"></i>&nbsp;VSSD Collage</div>
+        <div class="dashbord"><i class="bi bi-border-width"></i>&nbsp;Dashboard
+            <select name="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="Admission">
+            <i class="bi bi-collection"></i>&nbsp;Admission
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="student"><i class="bi bi-person-lines-fill"></i>&nbsp;Student
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="addfee"><i class="bi bi-currency-rupee"></i>&nbsp;Add Fee
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="reports"><i class="bi bi-pie-chart-fill"></i>&nbsp;Report
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="sfcourses"><i class="bi bi-person-lines-fill"></i>&nbsp;SF Courses
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="masters"><i class="bi bi-collection-fill"></i>&nbsp;Masters
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="setting"><i class="bi bi-gear"></i>&nbsp;setting
+            <select class="Dashboard">
+                <option value=""></option>
+            </select>
+        </div>
+        <div class="logout"><i class="bi bi-box-arrow-left"></i>&nbsp;Logout</div>
+        <div class="welcome">
+            <i class="bi bi-person-circle"></i>&nbsp;Welcome pramendra
+        </div>
+    </div>
+    <div class="box">
+        <div class="nav">
+            <div class="edit">Edit student Details</div>
+           
+            <div class="application">Input Application here</div>
+            <div class="search"><i class="bi bi-search"></i>&nbsp;Search Student</div>
+        </div>
+        <div class="form">Student Details Form</div>
+        <table>
+            <td class="Number">
+                <p>URN Number</p>
+                <input type="text" name="Number"
+                value="Input Student URN Number"><br>
+                  <p>University Enrollment Number</p>
+                <input type="text" name="NUmber"
+                value="Input Student University Roll NUmber"><br>
+                  <p>Student Name</p>
+                <input type="text" name="NUmber"
+                value="Input Student Name"><br>
+                  <p>Mobile Number</p>
+                <input type="text" name="NUmber"
+                value="Input Student Mobile Number"><br>
+                  <p>Program</p>
+                <input type="text" name="NUmber"
+                value="Select Program"><br>
+                  <p>Date Of Birth</p>
+                <input type="text" name="NUmber"
+                value="dd-mm-yyyy"><br>
+            </td>
+            <td class="Number">
+                <p>Application Number</p>
+                <input type="text"name="Application"
+                value="Input Student Application Number">
+                <p>UID Number</p>
+                <input type="text"name="Application"
+                value="Input Student UID Number">
+                <p>Father Name</p>
+                <input type="text"name="Application"
+                value="Input Student Father Name">
+                <p>Email ID</p>
+                <input type="text"name="Application"
+                value="Input Student Email">
+                <p>Class</p>
+                <input type="text"name="Application"
+                value="Select Class">
+                <p>Category</p>
+                <input type="text"name="Application"
+                value="Select Category">
+            </td>
+            <td class="Number">
+                <p>Registration Number</p>
+                <input type="text" name="Registration"
+                value="Input Student Registration Number">
+                <p>Adhaar Number</p>
+                <input type="text" name="Registration"
+                value="Input Student Adhaar Number">
+                <p>Mother Name</p>
+                <input type="text" name="Registration"
+                value="Input Student Mother Name">
+                <p>Gender</p>
+                <input type="text" name="Registration"
+                value="Select Gender">
+                <p>Year</p>
+                <input type="text" name="Registration"
+                value="Input Student year">
+                <p>Student ID</p>
+                <input type="text" name="Registration"
+                value="">
+            </td>
+        </table>
+        <div class="update"><i class="bi bi-pencil-square"></i>&nbsp;Update Student Details</div>
+    </div>
+</div>
+   
+</body>
+</html>
